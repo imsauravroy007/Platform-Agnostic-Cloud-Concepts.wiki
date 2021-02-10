@@ -1,8 +1,16 @@
- Column 1 Header  | Column 2 Header | Column 3 Header |
+  AWS             | Azure           | Reference       |
 | --------------- | --------------- | --------------- |
-| Row 1 Column 1 | Row 1 Column 2 | Row 1 Column 3 |
-| Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 |
-| Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 |                                		                           
+| EC2             | VM              | https://www.tutorialspoint.com/ubuntu/ubuntu_virtual_machines.htm
+                                      https://en.wikipedia.org/wiki/Virtual_machine
+                                      https://www.tutorialspoint.com/virtualization2.0/virtualization2.0_overview.htm                   |
+                                                                         
+| Batch          | Batch            | https://en.wikipedia.org/wiki/Batch_processing
+                                      https://www.tutorialspoint.com/jdbc/jdbc-batch-processing.htm
+                                                                                                                                        |
+| VPC            | VNET             | https://en.wikipedia.org/wiki/Network_virtualization
+                                      https://en.wikipedia.org/wiki/Virtual_private_network
+                                      https://www.linkedin.com/learning/networking-foundations-networking-basics
+                                      https://www.linkedin.com/learning/topics/virtualization                            |                                		                           
 	
 		
 
