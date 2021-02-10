@@ -9,7 +9,11 @@
 | VPC             | VNET             | https://en.wikipedia.org/wiki/Network_virtualization                                              |
 |                 |                  |   https://en.wikipedia.org/wiki/Virtual_private_network                                           |  
 |                 |                  |   https://www.linkedin.com/learning/networking-foundations-networking-basics                      |
-|                 |                 | https://www.linkedin.com/learning/topics/virtualization                                            |                                		                           
+|                 |                  | https://www.linkedin.com/learning/topics/virtualization                                            |   
+|                  |              | https://en.wikipedia.org/wiki/Network_virtualization                                              |
+|  Lambda         |    Function              |                                             |  
+|                 |                  |         https://en.wikipedia.org/wiki/Serverless_computing              |
+|                 |                  |    https://www.linkedin.com/learning/serverless-architecture                                        |                              		                           
 	
 		
 
