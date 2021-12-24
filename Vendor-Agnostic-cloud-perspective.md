@@ -5,5 +5,8 @@
 |  Zero trust and Security, encryption-at-rest + encryption-in-transit = Encryption in Use   |  Confidential VM's  | Confidential Computing | Nitro |
 |  Command Line, SDK, API's   |  gcloud  | Azure CLI,SDK | AWS CLI, SDK |
 |  Dedicated Computing /Isolated Computing/ Dedicated to a customer and not shared   |  Sole Tenants | Azure Dedicated Host | EC2 Dedicated Host |
+|  Layer 7 and Layer 4( TCP and UDP support), backend pool, front end pool, health check   |  Load Balancers  | Load Balancers  | Load Balancers  |
+|  Content Delivery, POP servers, Edge locations, Latency issues etc  |  Cloud CDN | Azure CDN  | CloudFront  |
+
 
  
