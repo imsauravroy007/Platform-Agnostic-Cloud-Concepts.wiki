@@ -1,4 +1,4 @@
-| Concept Mapping     | Google |Azure |
+| Concept Mapping     | Google |Azure | AWS |
 | ------------- | ------------- |-----------
-| (Commonality, Same configuration vm, group scaling etc)  | Managed Instance Groups  |  VM Scale Sets  |
-| Content Cell  | Content Cell  | |
+| (Commonality, Same configuration vm, group scaling etc)  | Managed Instance Groups  |  VM Scale Sets  |            |
+| (Templating, Automation and Reusability)  | Instance Template  |ARM Templates | CloudFormation
