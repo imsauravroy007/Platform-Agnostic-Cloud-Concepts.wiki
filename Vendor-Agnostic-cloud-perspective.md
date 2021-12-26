@@ -10,6 +10,6 @@
 |  Container PAAS ( running container workloads as PAAS)  |  Cloud Run | Azure container instances  | AWS Elastic Container Instances  |
 |  Running Web Applications/ Api Services as PAAS ( multi language support)  |  App Engine | App Service  | Beanstalk  |
 |  Access Management IAM, roles and Permissions  |  IAM | Azure AD  | IAM  |
-|  Reactive, event based programming, FAAS, microservices  |  Cloud Functions | Azure Functions  | Lambda |
+|  Reactive, event based programming, Async, FAAS, microservices  |  Cloud Functions | Azure Functions  | Lambda |
 
  
