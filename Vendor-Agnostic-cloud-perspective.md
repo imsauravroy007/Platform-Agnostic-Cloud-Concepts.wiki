@@ -11,5 +11,6 @@
 |  Running Web Applications/ Api Services as PAAS ( multi language support)  |  App Engine | App Service  | Beanstalk  |
 |  Access Management IAM, roles and Permissions  |  IAM | Azure AD  | IAM  |
 |  Reactive, event based programming, Async, FAAS, microservices  |  Cloud Functions | Azure Functions  | Lambda |
+|  Key Management, Encryption,   |  KMS  |Key Vault  | KMS |
 
  
