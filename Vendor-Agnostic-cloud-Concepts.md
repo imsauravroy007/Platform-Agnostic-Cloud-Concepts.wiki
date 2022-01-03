@@ -12,5 +12,5 @@
 |  Access Management IAM, roles and Permissions  |  IAM | Azure AD  | IAM  |
 |  Reactive, event based programming, Async, FAAS, microservices  |  Cloud Functions | Azure Functions  | Lambda |
 |  Key Management, Encryption,   |  KMS  |Key Vault  | KMS |
-
+|  Object Storage, BLOB's, large files  |  Cloud Storage  | Azure Storage - BLOB  | S3 |
  
